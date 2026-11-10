@@ -14,28 +14,28 @@
 
 <section class="scene" id="s1">
   <div class="eyebrow">optionsBot · the Reviewer agent</div>
-  <h1>158 AI code reviews.</h1>
+  <h1>150 AI code reviews.</h1>
   <h2 id="t1b" style="margin-top:40px;color:var(--muted);opacity:0">What they caught, and what they can't.</h2>
 </section>
 
 <section class="scene" id="s2">
-  <h2>158 reviews, by verdict</h2>
+  <h2>150 reviews, by verdict</h2>
   <div class="stack" id="stack">
-    <div style="background:var(--accent);flex:132"></div>
-    <div style="background:#ff7a6b;flex:19"></div>
+    <div style="background:var(--accent);flex:130"></div>
+    <div style="background:#ff7a6b;flex:12"></div>
     <div style="background:var(--human);flex:4"></div>
-    <div style="background:var(--muted);flex:3"></div>
+    <div style="background:var(--muted);flex:4"></div>
   </div>
   <div class="legend">
-    <div><b class="ok" data-to="132">0</b>clean</div>
-    <div><b class="bad" data-to="19">0</b>blocked a merge</div>
+    <div><b class="ok" data-to="130">0</b>clean</div>
+    <div><b class="bad" data-to="12">0</b>blocked a merge</div>
     <div><b class="warn" data-to="4">0</b>run failed, retried</div>
-    <div><b style="color:var(--muted)" data-to="3">0</b>incomplete, re-run</div>
+    <div><b style="color:var(--muted)" data-to="4">0</b>incomplete, re-run</div>
   </div>
 </section>
 
 <section class="scene" id="s3">
-  <h2>Three of the 19 blocks</h2>
+  <h2>Three of the 12 blocks</h2>
   <div class="box comment find"><div class="k">PR #241</div><div>A deploy could lose the realised P&amp;L of a close that filled while resting.</div></div>
   <div class="box comment find"><div class="k">PR #271</div><div>Re-running setup regenerated the admin password, so sign-in failed.</div></div>
   <div class="box comment find"><div class="k">PR #551</div><div>The rebuild would have reverted two merged features.</div></div>
@@ -45,7 +45,7 @@
   <h2>What it can't do</h2>
   <ul class="cant" style="margin-top:30px;padding:0">
     <li>Decide whether a trading rule is <span class="warn">right</span>: those changes wait for me.</li>
-    <li>Review files it didn't read: 3 reviews said so and were run again.</li>
+    <li>Review files it didn't read: 4 reviews said so and were run again.</li>
     <li>Replace the pipeline: CI still gates every merge.</li>
   </ul>
 </section>
@@ -69,7 +69,7 @@ $$('.find').forEach((f,i)=>f.style.opacity=ease(p(t,14.2+i*2.2,14.8+i*2.2)));
 $('#s4').style.opacity=vis(t,24.2,32.2);
 $$('.cant li').forEach((l,i)=>l.style.opacity=ease(p(t,25+i*1.6,25.6+i*1.6)));
 $('#s5').style.opacity=vis(t,32.2,D+1);
-captions(t,[[5,13,"About 1 in 8 reviews stopped a change before it merged."],
+captions(t,[[5,13,"About 1 in 12 reviews stopped a change before it merged."],
   [14,24,"Real bugs: lost money figures, a broken sign-in, deleted features."],
   [24.6,32,"So the rules about risk stay with a person."]]);
 $('#bar').style.width=(1080*t/D)+'px';

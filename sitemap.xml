@@ -50,7 +50,7 @@
     <video:video>
       <video:thumbnail_loc>https://rchau73.github.io/media/video4-poster.jpg</video:thumbnail_loc>
       <video:title>What an AI reviewer catches</video:title>
-      <video:description>158 AI code reviews on optionsBot: 19 blocked a merge. Three real bugs it caught, and what an AI reviewer still can't decide.</video:description>
+      <video:description>150 AI code reviews on optionsBot: 12 blocked a merge. Three real bugs it caught, and what an AI reviewer still can't decide.</video:description>
       <video:content_loc>https://rchau73.github.io/media/video4-ai-reviewer.mp4</video:content_loc>
       <video:duration>36</video:duration>
       <video:publication_date>2026-10-30</video:publication_date>
