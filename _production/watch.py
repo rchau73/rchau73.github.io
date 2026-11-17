@@ -113,6 +113,8 @@ PAGE = """<!doctype html>
 <script type="application/ld+json">
 {ld}
 </script>
+<!-- Visit counter: GoatCounter, no cookies, no personal data (counts pages, referrers and utm_campaign). -->
+<script data-goatcounter="https://rchau73.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="top">
@@ -160,7 +162,7 @@ PAGE = """<!doctype html>
 
 <footer class="wrap foot">
   <span>© 2026 Roberto Chau</span>
-  <span>Built with Claude Code; hosted on GitHub Pages.</span>
+  <span>Built with Claude Code; hosted on GitHub Pages. Visits counted without cookies.</span>
 </footer>
 </body>
 </html>
